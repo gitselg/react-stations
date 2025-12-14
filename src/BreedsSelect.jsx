@@ -23,7 +23,6 @@ export const BreedsSelect = ({ breeds, selected, value }) => {
   return (
     <>
       <select onChange={handleChange} value={value}>
-        <option value="" disabled>-- please select breed --</option>
         {breedslist}
       </select>
     </>

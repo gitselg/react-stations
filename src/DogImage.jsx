@@ -18,7 +18,7 @@
 export const DogImage = ({ imageUrl }) => {
   return (
     <>
-      <img src={imageUrl} />
+      <img src={imageUrl} style={{ width: '150px', height: '150px', objectFit: 'cover' }} />
     </>
   )
 }
